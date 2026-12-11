@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestion Bar - Le Prestige</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="application">
+
+    <header>
+      <h1>🍹 LE PRESTIGE</h1>
+      <p>Gestion des produits, stocks et finances</p>
+    </header>
+
+    <nav class="menu">
+      <button id="btn-accueil" data-page="accueil">🏠 Accueil</button>
+      <button id="btn-vente" data-page="vente">🛒 Vente</button>
+      <button id="btn-produits" data-page="produits">📦 Produits</button>
+      <button id="btn-stock" data-page="stock">📊 Stock</button>
+      <button id="btn-depenses" data-page="depenses">💸 Dépenses</button>
+      <button id="btn-finance" data-page="finance">💰 Finances</button>
+      <button id="btn-historique" data-page="historique">📋 Historique</button>
+      <button id="btn-bilans" data-page="bilans">📈 Bilans</button>
+    </nav>
+
+    <main>
+      <section id="contenu-accueil" class="section"></section>
+      <section id="contenu-vente" class="section" style="display:none"></section>
+      <section id="contenu-produits" class="section" style="display:none"></section>
+      <section id="contenu-stock" class="section" style="display:none"></section>
+      <section id="contenu-depenses" class="section" style="display:none"></section>
+      <section id="contenu-finance" class="section" style="display:none"></section>
+      <section id="contenu-historique" class="section" style="display:none"></section>
+      <section id="contenu-bilans" class="section" style="display:none"></section>
+    </main>
+
+    <footer>
+      <p>Gestion Bar © 2026 - LE PRESTIGE</p>
+    </footer>
+
+  </div>
+
+  <script src="main.js"></script>
+
+</body>
+</html>

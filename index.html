@@ -46,6 +46,18 @@
   </div>
 
   <script src="main.js"></script>
+<link rel="manifest" href="./manifest.json">
 
+<meta name="theme-color" content="#064e3b">
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("Mode hors ligne activé"))
+      .catch(error => console.log("Erreur :", error));
+  });
+}
+</script>
 </body>
 </html>
